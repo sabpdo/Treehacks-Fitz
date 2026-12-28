@@ -315,7 +315,7 @@ export function AIOutfitGenerator() {
           setShopSectionTitle("White Shirts");
           setReasoning(
             filteredItems.length > 0
-              ? `Found ${filteredItems.length} white shirts from our curated collection.`
+              ? `Found ${filteredItems.length} white shirts.`
               : `Found ${allItems.length} items from our collection.`
           );
         } else {
@@ -323,7 +323,7 @@ export function AIOutfitGenerator() {
           console.log("No DB items found, showing default items");
           setResults(getDefaultResults());
           setReasoning(
-            `Based on "${term}", I've curated 6 outfits that match your style profile. The first 3 are from your existing closet, optimized for versatility and seasonal relevance. The external picks complement your wardrobe gaps and align with your preference for neutral tones and minimal silhouettes.`
+            `6 outfits for "${term}".`
           );
         }
       } catch (error) {
@@ -331,7 +331,7 @@ export function AIOutfitGenerator() {
         // On error, show default items
         setResults(getDefaultResults());
         setReasoning(
-          `Based on "${term}", I've curated 6 outfits that match your style profile. The first 3 are from your existing closet, optimized for versatility and seasonal relevance. The external picks complement your wardrobe gaps and align with your preference for neutral tones and minimal silhouettes.`
+          `6 outfits for "${term}".`
         );
       } finally {
         setLoading(false);
@@ -372,7 +372,7 @@ export function AIOutfitGenerator() {
       setShopSectionTitle("");
       setResults(getDefaultResults());
       setReasoning(
-        `Based on "${term}", I've curated 6 outfits that match your style profile. The first 3 are from your existing closet, optimized for versatility and seasonal relevance. The external picks complement your wardrobe gaps and align with your preference for neutral tones and minimal silhouettes.`
+        `6 outfits for "${term}".`
       );
     } finally {
       setLoading(false);

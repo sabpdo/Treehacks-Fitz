@@ -546,7 +546,7 @@ export function PostDetail() {
                 </div>
                 <div className="border-t border-neutral-200/60 bg-neutral-50/50 px-5 py-3">
                   <p className="text-center text-[10px] leading-relaxed text-neutral-500">
-                    Powered by AI · Find exact items or discover similar styles
+                    Find exact items or similar styles
                   </p>
                 </div>
               </div>

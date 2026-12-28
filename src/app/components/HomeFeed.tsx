@@ -365,7 +365,7 @@ export function HomeFeed() {
       }
       const apiPost = await createPost({
         image_url: imageUrl,
-        caption: "Today's look — curated from my closet",
+        caption: "Today's look",
         item_ids: itemIds,
       });
       const uiPost = apiPostToOOTDPost(apiPost, currentUserId);
@@ -793,7 +793,7 @@ export function HomeFeed() {
               <h3 className="mb-0.5 text-sm uppercase tracking-wide text-neutral-500">
                 Today's Generated Look
               </h3>
-              <p className="text-xs text-neutral-400">Curated from your closet</p>
+              <p className="text-xs text-neutral-400">From your closet</p>
             </div>
 
             <div className="overflow-hidden rounded-2xl border border-neutral-200/60 bg-white shadow-sm">

@@ -199,9 +199,9 @@ export function Landing() {
           </motion.h2>
           <div className="mt-12 grid gap-6 md:grid-cols-3 md:gap-8">
             {[
-              { step: "1", icon: Camera, title: "Post your fit", text: "Snap your outfit of the day and share it with friends. One tap from your camera or roll." },
-              { step: "2", icon: Sparkles, title: "Get style recs", text: "AI suggests looks from your closet and curates picks. Weather-aware and tailored to your vibe." },
-              { step: "3", icon: Heart, title: "Share & discover", text: "See what your network is wearing, rank items together, and shop the look in one click." },
+              { step: "1", icon: Camera, title: "Post your fit", text: "Share your outfit of the day with friends." },
+              { step: "2", icon: Sparkles, title: "Get style recs", text: "AI suggests looks from your closet." },
+              { step: "3", icon: Heart, title: "Share & discover", text: "See what friends are wearing and shop the look." },
             ].map(({ step, icon: Icon, title, text }, i) => (
               <motion.div
                 key={step}
@@ -236,14 +236,6 @@ export function Landing() {
           >
             Fits from the community
           </motion.h2>
-          <motion.p
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            className="mx-auto mt-2 max-w-sm text-center text-sm text-white/50"
-          >
-            Real outfits, real style. Join and share yours.
-          </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -280,9 +272,6 @@ export function Landing() {
           <h2 className="text-xl font-semibold text-white md:text-2xl">
             Ready to share your fit?
           </h2>
-          <p className="mt-2 text-sm text-white/60">
-            Join fitz and start posting in seconds.
-          </p>
           <div className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:justify-center">
             <Link
               to="/signup"
