@@ -145,7 +145,7 @@ function serpResultToShoppingItem(
     id: `serp-${index}-${Math.random().toString(36).slice(2, 9)}`,
     name: r.title,
     brand: r.source ?? undefined,
-    image_url: r.thumbnail ?? "https://via.placeholder.com/400x533?text=No+Image",
+    image_url: r.thumbnail ?? "/outfits/outfit1.jpg",
     url: r.product_link,
     price: parsePrice(r.price),
     currency: "$",
@@ -627,7 +627,7 @@ export function AIOutfitGenerator() {
                               className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                               onError={(e) => {
                                 const target = e.target as HTMLImageElement;
-                                target.src = "https://via.placeholder.com/400x533?text=No+Image";
+                                target.src = "/outfits/outfit1.jpg";
                               }}
                             />
 
@@ -825,7 +825,7 @@ export function AIOutfitGenerator() {
                     className="h-64 w-full object-contain sm:h-full sm:object-cover bg-white"
                     onError={(e) => {
                       const target = e.target as HTMLImageElement;
-                      target.src = "https://via.placeholder.com/400x533?text=No+Image";
+                      target.src = "/outfits/outfit1.jpg";
                     }}
                   />
                 </div>
