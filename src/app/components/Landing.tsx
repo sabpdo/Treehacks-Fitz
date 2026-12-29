@@ -49,11 +49,6 @@ export function Landing() {
     parallax(-20, 10), parallax(10, -18), parallax(-16, 14), parallax(22, -8),
   ];
 
-  // @ symbol: fades and drifts slightly as you scroll
-  const atOpacity = useTransform(scrollYProgress, [0, 0.25, 0.5, 0.75, 1], [0.14, 0.08, 0.04, 0.07, 0.03]);
-  const atYOffset = useTransform(scrollYProgress, [0, 0.5, 1], [0, 24, 0]);
-  const atY = useTransform(atYOffset, (v) => `calc(-50% + ${v}px)`);
-  const atScale = useTransform(scrollYProgress, [0, 0.5, 1], [1, 1.08, 1]);
 
   return (
     <div ref={containerRef} className="min-h-screen bg-[#0a0a0a] text-white overflow-x-hidden">
@@ -78,23 +73,6 @@ export function Landing() {
         ))}
       </div>
 
-      {/* Glossy @ symbol - moves and fades with scroll */}
-      <motion.div
-        className="fixed top-1/2 left-1/2 -translate-x-1/2 z-[2] pointer-events-none select-none hidden lg:block"
-        style={{ y: atY, opacity: atOpacity, scale: atScale }}
-        aria-hidden
-      >
-        <span
-          className="block text-[min(28vw,320px)] font-extralight"
-          style={{
-            fontFamily: "system-ui, sans-serif",
-            textShadow: "0 0 80px rgba(255,255,255,0.2)",
-            filter: "drop-shadow(0 0 40px rgba(96,165,250,0.2))",
-          }}
-        >
-          @
-        </span>
-      </motion.div>
 
       {/* Top bar */}
       <header className="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-black/40 backdrop-blur-xl">
@@ -294,10 +272,6 @@ export function Landing() {
       <footer className="relative z-10 border-t border-white/10 py-6">
         <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 px-6 md:flex-row md:px-8">
           <img src="/fitz.png" alt="fitz" className="h-7 w-auto opacity-70" />
-          <div className="flex items-center gap-6 text-xs text-white/40">
-            <a href="#" className="transition-colors hover:text-white/70">Terms</a>
-            <a href="#" className="transition-colors hover:text-white/70">Privacy</a>
-          </div>
         </div>
       </footer>
     </div>
